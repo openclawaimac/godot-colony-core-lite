@@ -1,0 +1,28 @@
+; Engine configuration file.
+; Colony Core for Godot 4 (by huginhelm).
+
+config_version=5
+
+[application]
+
+run/main_scene="res://demo/lite_demo.tscn"
+
+config/name="Colony Core for Godot 4"
+config/version="1.0.0"
+config/description="Deterministic, headless-tested colony simulation core for Godot 4: priority job board, atomic reservations, job queue and grid pathfinding."
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/colony_core/plugin.cfg")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"

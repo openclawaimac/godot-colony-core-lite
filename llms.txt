@@ -1,0 +1,18 @@
+# Colony Core Lite for Godot 4
+
+> Free MIT edition of Colony Core: a deterministic, headless-tested job queue and task scheduling core for colony sims, management games with settlers, and RimWorld-like work-priority systems in Godot 4 (pure typed GDScript).
+
+## Contents
+- `addons/colony_core/core/` — `ColonySim`, `ColonyAgent`, `ColonyReservationRegistry`, `ColonyGridPath`
+- `addons/colony_core/jobs/` — `ColonyJob`, `ColonyJobBoard`, `ColonySpatialIndex`
+- `addons/colony_core/logistics/` — `ColonyItemStore`, `ColonyStockpileManager`, `ColonyLogistics`
+- `addons/colony_core/world/colony_grid.gd` — `ColonyGrid`
+- `addons/colony_core/data/` — `ColonyDB`, `ColonyDefinitions`
+- `data/colony_definitions.json`, `data/colony_definitions.tres` — example definitions
+- `demo/lite_demo.tscn` — playable 20-colonist demo
+- `tests/` — headless tests (40 tests, 429 checks)
+- `tools/run_tests.sh` — strict test runner
+- `docs/API.md` — API reference
+
+## Pro edition
+Colony Core Pro is a drop-in superset (blueprints, bills, rooms, needs, economy stats, replay): https://huginhelm.itch.io/colony-core

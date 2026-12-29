@@ -1,0 +1,24 @@
+{
+  "items": [
+    {"id": "wood", "stack_limit": 50},
+    {"id": "plank", "stack_limit": 50},
+    {"id": "stone", "stack_limit": 50},
+    {"id": "ore", "stack_limit": 50},
+    {"id": "iron", "stack_limit": 50},
+    {"id": "food", "stack_limit": 40},
+    {"id": "meal", "stack_limit": 30}
+  ],
+  "work_types": [
+    {"id": "haul"},
+    {"id": "mine"},
+    {"id": "build"},
+    {"id": "craft"}
+  ],
+  "job_types": [
+    {"id": "haul_item", "work_type": "haul"},
+    {"id": "chop_tree", "work_type": "mine"},
+    {"id": "mine_rock", "work_type": "mine"},
+    {"id": "build", "work_type": "build"},
+    {"id": "craft", "work_type": "craft"}
+  ]
+}

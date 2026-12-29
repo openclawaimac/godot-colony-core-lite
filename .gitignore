@@ -1,0 +1,15 @@
+# Godot 4 auto-generated cache and import data
+.godot/
+
+# Build / export artifacts
+exports/
+build/
+dist/
+
+# Logs and test run output
+*.log
+tests/last_run.txt
+
+# OS clutter
+.DS_Store
+Thumbs.db
